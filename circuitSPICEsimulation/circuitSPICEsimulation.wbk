@@ -4,11 +4,9 @@
     {
       "analysis": "TRAN",
       "commands": [
-        ".tran 1m 300m 0 1m",
+        ".tran 1m 500m 0",
         ".kicad adjustpaths",
-        ".save all",
-        ".probe alli",
-        ".probe allp"
+        ".save all"
       ],
       "dottedSecondary": true,
       "margins": {
@@ -21,8 +19,8 @@
       "showGrid": true,
       "traces": [
         {
-          "color": "rgb(228, 222, 21)",
-          "signal": "V(Net-_R2-+_)",
+          "color": "rgb(228, 26, 28)",
+          "signal": "V(ADC_OUT)",
           "trace_type": 257
         }
       ]
